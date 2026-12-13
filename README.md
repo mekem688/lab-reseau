@@ -4,6 +4,17 @@
 
 Ce projet met en place un environnement de laboratoire avec **Active Directory Domain Services (AD DS)**. Il documente la création d’un utilisateur dans le domaine, puis l’intégration d’un poste client Windows 10 au domaine.
 
+## Captures
+
+Les captures illustrent la création de l’utilisateur, les informations d’identification et la finalisation de l’adhésion au domaine.
+
+- [Création du nouvel utilisateur](captures/Capture_d_cran_2026-12-05_120820.png)
+- [Renseignement du prénom et du nom](captures/Capture_d_cran_2026-12-05_120851.png)
+- [Configuration du mot de passe](captures/Capture_d_cran_2026-12-05_120954.png)
+- [Identification requise par PowerShell](captures/Capture_d_cran_2026-12-05_121658.png)
+- [Ajout d’un compte autorisé](captures/Capture_d_cran_2026-12-05_123952.png)
+- [Session Windows sur le domaine](captures/Capture_d_cran_2026-12-05_124259.png)
+
 ## Objectifs
 
 - Administrer un domaine Active Directory depuis Windows Server.
